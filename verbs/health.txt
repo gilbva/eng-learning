@@ -1,0 +1,11 @@
+Heal
+Recover
+Cure
+Injure
+Hurt
+Treat
+Sick
+Feel better
+Exercise
+Rest
+Breathe

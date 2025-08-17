@@ -1,0 +1,12 @@
+Allow
+Permit
+Forbid
+Ban
+Authorize
+Prohibit
+Approve
+Reject
+Accept
+Claim
+Declare
+File

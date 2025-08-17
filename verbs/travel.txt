@@ -1,0 +1,12 @@
+Travel
+Move
+Go
+Arrive
+Leave
+Fly
+Drive
+Walk
+Run
+Climb
+Navigate
+Explore

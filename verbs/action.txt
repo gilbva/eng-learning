@@ -1,0 +1,12 @@
+Jump
+Walk
+Climb
+Throw
+Catch
+Kick
+Move
+Dance
+Slide
+Fall
+Fly
+Swim

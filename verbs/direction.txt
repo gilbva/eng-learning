@@ -1,0 +1,13 @@
+Go
+Come
+Arrive
+Leave
+Stay
+Enter
+Exit
+Approach
+Depart
+Move
+Return
+Stay
+Turn
